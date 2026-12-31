@@ -1,6 +1,9 @@
-*.class
+*.o
+*.exe
+*.out
 out/
-target/
+build/
 .idea/
 *.iml
+.vscode/
 .DS_Store
